@@ -1,19 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
-           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-           xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
-           xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
-           xsi:type="TaskPaneApp">
-  <Id>a3728c4b-9930-4339-9cb6-5cbaa1f824a4</Id>
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
+  <Id>e42ca4b9-f9be-4caa-8349-d4dfd5b50bb2</Id>
   <Version>1.0.0.0</Version>
   <ProviderName>RefJump</ProviderName>
-  <DefaultLocale>de-DE</DefaultLocale>
+  <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="RefJump"/>
-  <Description DefaultValue="Mit Ctrl+Option+1..9 zur n-ten Referenz einer Formel springen, mit Ctrl+Option+0 zurück."/>
+  <Description DefaultValue="Ctrl+Option+1-9 jumps to the n-th reference of a formula, Ctrl+Option+0 jumps back."/>
   <IconUrl DefaultValue="https://03paul.github.io/refjump/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://03paul.github.io/refjump/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://03paul.github.io/refjump/assets/icon-80.png"/>
   <SupportUrl DefaultValue="https://03paul.github.io/refjump/taskpane.html"/>
-  <AppDomains/>
+  <AppDomains>
+    <AppDomain>https://03paul.github.io</AppDomain>
+  </AppDomains>
   <Hosts>
     <Host Name="Workbook"/>
   </Hosts>
@@ -25,38 +26,38 @@
     <Hosts>
       <Host xsi:type="Workbook">
         <Runtimes>
-          <Runtime resid="Taskpane.Url" lifetime="long"/>
+          <Runtime resid="RefJump.Url" lifetime="long" />
         </Runtimes>
         <DesktopFormFactor>
           <GetStarted>
             <Title resid="GetStarted.Title"/>
             <Description resid="GetStarted.Description"/>
-            <LearnMoreUrl resid="Taskpane.Url"/>
+            <LearnMoreUrl resid="GetStarted.LearnMoreUrl"/>
           </GetStarted>
-          <FunctionFile resid="Taskpane.Url"/>
+          <FunctionFile resid="RefJump.Url" />
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
             <OfficeTab id="TabHome">
-              <Group id="RefJumpGroup">
-                <Label resid="Group.Label"/>
+              <Group id="CommandsGroup">
+                <Label resid="CommandsGroup.Label" />
                 <Icon>
-                  <bt:Image size="16" resid="Icon.16"/>
-                  <bt:Image size="32" resid="Icon.32"/>
-                  <bt:Image size="80" resid="Icon.80"/>
+                  <bt:Image size="16" resid="Icon.16x16" />
+                  <bt:Image size="32" resid="Icon.32x32" />
+                  <bt:Image size="80" resid="Icon.80x80" />
                 </Icon>
-                <Control xsi:type="Button" id="RefJumpTaskpaneButton">
-                  <Label resid="Button.Label"/>
+                <Control xsi:type="Button" id="TaskpaneButton">
+                  <Label resid="TaskpaneButton.Label" />
                   <Supertip>
-                    <Title resid="Button.Label"/>
-                    <Description resid="Button.Tooltip"/>
+                    <Title resid="TaskpaneButton.Label" />
+                    <Description resid="TaskpaneButton.Tooltip" />
                   </Supertip>
                   <Icon>
-                    <bt:Image size="16" resid="Icon.16"/>
-                    <bt:Image size="32" resid="Icon.32"/>
-                    <bt:Image size="80" resid="Icon.80"/>
+                    <bt:Image size="16" resid="Icon.16x16" />
+                    <bt:Image size="32" resid="Icon.32x32" />
+                    <bt:Image size="80" resid="Icon.80x80" />
                   </Icon>
                   <Action xsi:type="ShowTaskpane">
-                    <TaskpaneId>RefJumpPane</TaskpaneId>
-                    <SourceLocation resid="Taskpane.Url"/>
+                    <TaskpaneId>ShowTaskpaneButton</TaskpaneId>
+                    <SourceLocation resid="RefJump.Url" />
                   </Action>
                 </Control>
               </Group>
@@ -67,21 +68,22 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://03paul.github.io/refjump/assets/icon-16.png"/>
-        <bt:Image id="Icon.32" DefaultValue="https://03paul.github.io/refjump/assets/icon-32.png"/>
-        <bt:Image id="Icon.80" DefaultValue="https://03paul.github.io/refjump/assets/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://03paul.github.io/refjump/assets/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://03paul.github.io/refjump/assets/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://03paul.github.io/refjump/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://03paul.github.io/refjump/taskpane.html"/>
+        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://go.microsoft.com/fwlink/?LinkId=276812" />
+        <bt:Url id="RefJump.Url" DefaultValue="https://03paul.github.io/refjump/taskpane.html" />
       </bt:Urls>
       <bt:ShortStrings>
-        <bt:String id="GetStarted.Title" DefaultValue="RefJump ist bereit"/>
-        <bt:String id="Group.Label" DefaultValue="RefJump"/>
-        <bt:String id="Button.Label" DefaultValue="RefJump"/>
+        <bt:String id="GetStarted.Title" DefaultValue="RefJump is ready" />
+        <bt:String id="CommandsGroup.Label" DefaultValue="RefJump" />
+        <bt:String id="TaskpaneButton.Label" DefaultValue="RefJump" />
       </bt:ShortStrings>
       <bt:LongStrings>
-        <bt:String id="GetStarted.Description" DefaultValue="Ctrl+Option+1..9: zur n-ten Referenz springen. Ctrl+Option+0: zurück."/>
-        <bt:String id="Button.Tooltip" DefaultValue="Zeigt die nummerierten Referenzen der aktiven Zelle und den Rücksprung-Stack. Einmal klicken aktiviert die Shortcuts in dieser Mappe."/>
+        <bt:String id="GetStarted.Description" DefaultValue="Ctrl+Option+1-9: jump to reference. Ctrl+Option+0: jump back." />
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Shows the numbered references of the active cell and the jump stack." />
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>
