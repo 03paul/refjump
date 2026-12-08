@@ -17,11 +17,6 @@
   <Hosts>
     <Host Name="Workbook"/>
   </Hosts>
-  <Requirements>
-    <Sets DefaultMinVersion="1.1">
-      <Set Name="SharedRuntime" MinVersion="1.1"/>
-    </Sets>
-  </Requirements>
   <DefaultSettings>
     <SourceLocation DefaultValue="https://03paul.github.io/refjump/taskpane.html"/>
   </DefaultSettings>
@@ -41,14 +36,14 @@
           <FunctionFile resid="Taskpane.Url"/>
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
             <OfficeTab id="TabHome">
-              <Group id="RefJump.Group">
+              <Group id="RefJumpGroup">
                 <Label resid="Group.Label"/>
                 <Icon>
                   <bt:Image size="16" resid="Icon.16"/>
                   <bt:Image size="32" resid="Icon.32"/>
                   <bt:Image size="80" resid="Icon.80"/>
                 </Icon>
-                <Control xsi:type="Button" id="RefJump.TaskpaneButton">
+                <Control xsi:type="Button" id="RefJumpTaskpaneButton">
                   <Label resid="Button.Label"/>
                   <Supertip>
                     <Title resid="Button.Label"/>
@@ -90,5 +85,5 @@
       </bt:LongStrings>
     </Resources>
   </VersionOverrides>
-  <ExtendedOverrides Url="https://03paul.github.io/refjump/shortcuts.json"/>
+  <ExtendedOverrides Url="https://03paul.github.io/refjump/shortcuts.json"></ExtendedOverrides>
 </OfficeApp>

@@ -56,70 +56,70 @@
       "action": "REFJUMP_1",
       "key": {
         "default": "Ctrl+Alt+Shift+1",
-        "mac": "Ctrl+Alt+1"
+        "mac": "Ctrl+Option+1"
       }
     },
     {
       "action": "REFJUMP_2",
       "key": {
         "default": "Ctrl+Alt+Shift+2",
-        "mac": "Ctrl+Alt+2"
+        "mac": "Ctrl+Option+2"
       }
     },
     {
       "action": "REFJUMP_3",
       "key": {
         "default": "Ctrl+Alt+Shift+3",
-        "mac": "Ctrl+Alt+3"
+        "mac": "Ctrl+Option+3"
       }
     },
     {
       "action": "REFJUMP_4",
       "key": {
         "default": "Ctrl+Alt+Shift+4",
-        "mac": "Ctrl+Alt+4"
+        "mac": "Ctrl+Option+4"
       }
     },
     {
       "action": "REFJUMP_5",
       "key": {
         "default": "Ctrl+Alt+Shift+5",
-        "mac": "Ctrl+Alt+5"
+        "mac": "Ctrl+Option+5"
       }
     },
     {
       "action": "REFJUMP_6",
       "key": {
         "default": "Ctrl+Alt+Shift+6",
-        "mac": "Ctrl+Alt+6"
+        "mac": "Ctrl+Option+6"
       }
     },
     {
       "action": "REFJUMP_7",
       "key": {
         "default": "Ctrl+Alt+Shift+7",
-        "mac": "Ctrl+Alt+7"
+        "mac": "Ctrl+Option+7"
       }
     },
     {
       "action": "REFJUMP_8",
       "key": {
         "default": "Ctrl+Alt+Shift+8",
-        "mac": "Ctrl+Alt+8"
+        "mac": "Ctrl+Option+8"
       }
     },
     {
       "action": "REFJUMP_9",
       "key": {
         "default": "Ctrl+Alt+Shift+9",
-        "mac": "Ctrl+Alt+9"
+        "mac": "Ctrl+Option+9"
       }
     },
     {
       "action": "REFJUMP_BACK",
       "key": {
         "default": "Ctrl+Alt+Shift+0",
-        "mac": "Ctrl+Alt+0"
+        "mac": "Ctrl+Option+0"
       }
     }
   ]
