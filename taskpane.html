@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RefJump</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="parser.js"></script>
+  <script src="refjump.js"></script>
+  <style>
+    :root { --fg:#1f2328; --muted:#6e7781; --line:#d0d7de; --accent:#107c41; --bad:#b42318; --bg2:#f6f8fa; }
+    * { box-sizing: border-box; }
+    body { margin:0; padding:14px; font:13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--fg); }
+    h1 { font-size:15px; margin:0 0 2px; }
+    h2 { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:16px 0 6px; }
+    .sub { color:var(--muted); font-size:12px; }
+    #cell { font-weight:600; }
+    #formula { display:block; margin-top:4px; padding:6px 8px; background:var(--bg2); border-radius:4px; font:12px ui-monospace, Menlo, monospace; word-break:break-all; }
+    ul { list-style:none; margin:0; padding:0; }
+    #refs li { display:grid; grid-template-columns:auto 1fr; gap:2px 8px; padding:6px 4px; border-bottom:1px solid var(--line); cursor:pointer; }
+    #refs li:hover { background:var(--bg2); }
+    #refs li.bad { cursor:default; }
+    #refs li.bad .tgt { color:var(--bad); }
+    #refs code { font:12px ui-monospace, Menlo, monospace; word-break:break-all; }
+    #refs .tgt, #refs .note { grid-column:2; color:var(--muted); font-size:12px; }
+    kbd { grid-row:span 2; align-self:start; font:11px ui-monospace, Menlo, monospace; padding:1px 5px; border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; background:#fff; }
+    #stack li { font:12px ui-monospace, Menlo, monospace; padding:3px 4px; }
+    #stack li.top { color:var(--accent); font-weight:600; }
+    .muted { color:var(--muted); cursor:default !important; }
+    .btns { display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; }
+    button { font:inherit; font-size:12px; padding:4px 10px; border:1px solid var(--line); border-radius:4px; background:#fff; cursor:pointer; }
+    button:hover { border-color:var(--accent); }
+    .status { margin-top:16px; font-size:12px; color:var(--muted); }
+    .status.error { color:var(--bad); }
+  </style>
+</head>
+<body>
+  <h1>RefJump</h1>
+  <div class="sub"><kbd>⌃⌥1</kbd>–<kbd>⌃⌥9</kbd> springt zur n-ten Referenz, <kbd>⌃⌥0</kbd> zurück.</div>
+
+  <h2>Aktive Zelle</h2>
+  <div id="cell">–</div>
+  <code id="formula"></code>
+
+  <h2>Referenzen</h2>
+  <ul id="refs"><li class="muted">–</li></ul>
+
+  <h2>Rücksprung-Stack</h2>
+  <ul id="stack"><li class="muted">leer</li></ul>
+  <div class="btns">
+    <button id="btn-back">← Zurück (⌃⌥0)</button>
+    <button id="btn-refresh">Aktualisieren</button>
+    <button id="btn-clear">Stack leeren</button>
+  </div>
+
+  <div id="status" class="status">Lade …</div>
+</body>
+</html>

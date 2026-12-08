@@ -1,0 +1,126 @@
+{
+  "actions": [
+    {
+      "id": "REFJUMP_1",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 1 springen"
+    },
+    {
+      "id": "REFJUMP_2",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 2 springen"
+    },
+    {
+      "id": "REFJUMP_3",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 3 springen"
+    },
+    {
+      "id": "REFJUMP_4",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 4 springen"
+    },
+    {
+      "id": "REFJUMP_5",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 5 springen"
+    },
+    {
+      "id": "REFJUMP_6",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 6 springen"
+    },
+    {
+      "id": "REFJUMP_7",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 7 springen"
+    },
+    {
+      "id": "REFJUMP_8",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 8 springen"
+    },
+    {
+      "id": "REFJUMP_9",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zu Referenz 9 springen"
+    },
+    {
+      "id": "REFJUMP_BACK",
+      "type": "ExecuteFunction",
+      "name": "RefJump: zurück zur Ursprungszelle"
+    }
+  ],
+  "shortcuts": [
+    {
+      "action": "REFJUMP_1",
+      "key": {
+        "default": "Ctrl+Alt+Shift+1",
+        "mac": "Ctrl+Alt+1"
+      }
+    },
+    {
+      "action": "REFJUMP_2",
+      "key": {
+        "default": "Ctrl+Alt+Shift+2",
+        "mac": "Ctrl+Alt+2"
+      }
+    },
+    {
+      "action": "REFJUMP_3",
+      "key": {
+        "default": "Ctrl+Alt+Shift+3",
+        "mac": "Ctrl+Alt+3"
+      }
+    },
+    {
+      "action": "REFJUMP_4",
+      "key": {
+        "default": "Ctrl+Alt+Shift+4",
+        "mac": "Ctrl+Alt+4"
+      }
+    },
+    {
+      "action": "REFJUMP_5",
+      "key": {
+        "default": "Ctrl+Alt+Shift+5",
+        "mac": "Ctrl+Alt+5"
+      }
+    },
+    {
+      "action": "REFJUMP_6",
+      "key": {
+        "default": "Ctrl+Alt+Shift+6",
+        "mac": "Ctrl+Alt+6"
+      }
+    },
+    {
+      "action": "REFJUMP_7",
+      "key": {
+        "default": "Ctrl+Alt+Shift+7",
+        "mac": "Ctrl+Alt+7"
+      }
+    },
+    {
+      "action": "REFJUMP_8",
+      "key": {
+        "default": "Ctrl+Alt+Shift+8",
+        "mac": "Ctrl+Alt+8"
+      }
+    },
+    {
+      "action": "REFJUMP_9",
+      "key": {
+        "default": "Ctrl+Alt+Shift+9",
+        "mac": "Ctrl+Alt+9"
+      }
+    },
+    {
+      "action": "REFJUMP_BACK",
+      "key": {
+        "default": "Ctrl+Alt+Shift+0",
+        "mac": "Ctrl+Alt+0"
+      }
+    }
+  ]
+}
